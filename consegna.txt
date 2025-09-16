@@ -1,0 +1,17 @@
+1) Todo User
+2) Riempire Repository
+3) Iniziare a creare una pagina con la form di Registrazione
+4) Fare il metodo per effettuare la post delle registrazione
+5) Fare pagina per login
+6) Fare  il metodo per effettuare il login. Avrete bisogno forse di creare nuovi metodi nella repository
+7) Fare pagina utenza (in particolare vi servirà la logica dei @param con default e @if che ho usato nella calcolatrice)
+
+Consegne FALCOLATIVE FINALI AGGIUNTIVE
+a) permettere il login sia tramite username che mail, in un solo campo
+b) fare il controllo, quando registrate, che la password sia sicura, vale a dire
+    - min 8 caratteri
+    - una maiusc
+    - una minusc
+    - un numero
+    - un carattere speciale tra !$%&
+    - non abbia una sottostringa di almeno 4 caratteri in comune con lo username (come ultimissima)
